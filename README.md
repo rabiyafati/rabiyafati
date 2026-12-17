@@ -6,11 +6,11 @@ I'm a Computer Science Engineering student learning Python, data analysis and we
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Student Performance Analyzer](https://github.com/rabiyafati/student-performance-analyzer-a) | Turns student marks into averages, performance levels and charts | Python, pandas, Matplotlib |
+| [Student Performance Analyzer](https://github.com/rabiyafati/student-performance-analyzer) | Turns student marks into averages, performance levels and charts | Python, pandas, Matplotlib |
 
 ## Tools I use
 
-Python · pandas · Matplotlib · Jupyter / Google Colab · Git and GitHub
+Python · pandas · Matplotlib · Google Colab · GitHub
 
 ## Currently exploring
 
