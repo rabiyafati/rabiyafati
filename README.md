@@ -1,19 +1,18 @@
 # Hi, I'm Rabiya 👋
 
-I'm a Computer Science Engineering student learning Python, data analysis and web development. I learn best by building small projects and improving them.
+I'm a Computer Science Engineering student learning Python, networking and web development. I learn best by building small projects and improving them.
 
 ## Projects
 
 | Project | What it does | Built with |
 |---|---|---|
+| [Notes API with Docker and NGINX](https://github.com/rabiyafati/notes-api-docker) | Saves notes through an API that runs behind a reverse proxy | Python, FastAPI, Docker, NGINX |
+| [Network Log Checker](https://github.com/rabiyafati/network-log-checker) | Finds the most serious problems in a network device log | Python, pytest |
 | [Student Performance Analyzer](https://github.com/rabiyafati/student-performance-analyzer) | Turns student marks into averages, performance levels and charts | Python, pandas, Matplotlib |
 
-## Tools I use
+## What I'm learning
 
-Python · pandas · Matplotlib · Google Colab · GitHub
-
-## Currently exploring
-
-- Machine learning basics
-- Web development
-- AI-assisted development with ChatGPT and Codex
+- **Python:** scripts, data analysis and testing
+- **Networking:** devices, the OSI model and proxies
+- **Web and tools:** APIs, Docker, NGINX and GitHub Actions
+- **AI:** machine learning basics, and AI-assisted development with ChatGPT and Codex
