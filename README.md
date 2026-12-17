@@ -1,22 +1,19 @@
-# Hi, I'm Rabiya
+# Hi, I'm Rabiya 👋
 
-🎓 Computer Science Engineering student
-
-💻 Interested in AI/ML, Python, and Web Development
-
-## About Me
-- 🌱 Currently learning Python and AI
-- 🤖 Exploring AI-assisted development with ChatGPT and Codex
-- 🛠️ Building projects to improve my coding and problem-solving skills
-- 🎯 Goal: Develop practical AI and software projects
-
-## Skills & Tools
-- Programming: Python (learning)
-- AI Tools: ChatGPT, Codex
-- Interests: Machine Learning, Web Development
+I'm a Computer Science Engineering student learning Python, data analysis and web development. I learn best by building small projects and improving them.
 
 ## Projects
-Projects will be added here as I build and document them.
 
----
-⭐ Thanks for visiting my profile!#rabiya
+| Project | What it does | Built with |
+|---|---|---|
+| [Student Performance Analyzer](https://github.com/rabiyafati/student-performance-analyzer-a) | Turns student marks into averages, performance levels and charts | Python, pandas, Matplotlib |
+
+## Tools I use
+
+Python · pandas · Matplotlib · Jupyter / Google Colab · Git and GitHub
+
+## Currently exploring
+
+- Machine learning basics
+- Web development
+- AI-assisted development with ChatGPT and Codex
